@@ -1,0 +1,73 @@
+*{
+margin: 0;
+padding: 0;
+}
+body {
+    background-color: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    }
+.contenedor{
+    width: 100%;
+    max-width: 600px;
+    background-color: darkgrey;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+p{
+    margin-bottom: 0px!important;
+}
+.nueva-tarea {
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.header{
+    text-align: center;
+}
+.estadisticas{
+    display: flex;
+    justify-content: space-evenly;
+}
+.contenedor-agregar{
+    display: flex;
+    gap: 6px;
+}
+.texto-tarea{
+    width: 100%;
+}
+.seccion-tareas {
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.elementos-tareas {
+    display: grid;
+    grid-template-columns: 80px 1fr 70px;
+    padding: 10px 15px;
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #FFFFFF;
+    font-weight: 700;
+    color: #555;
+}
+li {
+    list-style: none;
+}
+.lista-tareas {
+    margin-left: -32px;
+}
+.id-tarea {
+    padding-left: 14px;
+}
+.acciones {
+    padding-right: 42px;
+}
+
+li {
+    background-color: #f9f9f9;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
